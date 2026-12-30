@@ -138,10 +138,12 @@ public PlayManager() {
             // when a mino becomes inactive, check if line(s) can be deleted
             checkDelete();
         }
-        else {
+        else 
+        {
             currentMino.update();
         }
     }
+
     private void checkDelete() {
 
         int lineCount = 0;
